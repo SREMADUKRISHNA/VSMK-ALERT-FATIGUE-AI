@@ -1,0 +1,18 @@
+app:
+  name: "VSMK-Cognitive-Fatigue-System"
+  version: "1.0.0"
+  env: "production"
+
+data:
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+  simulated_path: "data/simulated"
+
+api:
+  host: "127.0.0.1"
+  port: 5000
+
+simulation:
+  analysts: 5
+  shift_length_hours: 8
+  base_alert_rate_per_hour: 40

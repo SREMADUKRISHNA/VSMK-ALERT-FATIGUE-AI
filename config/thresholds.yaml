@@ -1,0 +1,18 @@
+fatigue_score:
+  low: 30
+  medium: 60
+  high: 80
+  critical: 90
+
+response_time_ms:
+  baseline: 120000  # 2 minutes
+  warning: 300000   # 5 minutes
+  critical: 600000  # 10 minutes
+
+error_rate:
+  warning: 0.05     # 5% error rate
+  critical: 0.15    # 15% error rate
+
+cognitive_load_index:
+  warning: 70
+  overload: 85

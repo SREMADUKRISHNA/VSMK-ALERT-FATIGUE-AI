@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+pyyaml
+pydantic
+jinja2
+requests
+python-multipart
+httpx
+pytest
